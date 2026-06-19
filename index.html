@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urenregistratie</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Urenregistratie Systeem</h1>
+
+    <div class="card">
+        <h2>Dashboard</h2>
+        <div id="feestdagen">
+            Feestdagen laden...
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Uren registreren</h2>
+
+        <input type="text" id="naam" placeholder="Naam">
+
+        <input type="date" id="datum">
+
+        <input type="number" id="uren" placeholder="Aantal uren">
+
+        <button id="opslaanBtn">Opslaan</button>
+    </div>
+
+    <div class="card">
+        <h2>Geregistreerde uren</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Naam</th>
+                    <th>Datum</th>
+                    <th>Uren</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabelBody"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
